@@ -1,6 +1,6 @@
 Phone Icons:
 ```csharp
-public enum PhoneApps
+enum PhoneApps
 {
 	APP_CAMERA,
 	APP_CHAT,
@@ -25,5 +25,6 @@ public enum PhoneApps
 	APP_SECUROSERV,
 	APP_COORDS,
 	APP_RSS
+        // Anything afterwards is just the camera icon from what I saw
 }
 ```
