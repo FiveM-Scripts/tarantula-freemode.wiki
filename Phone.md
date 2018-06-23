@@ -1,6 +1,6 @@
 Phone Icons:
 ```csharp
-enum PhoneApps
+enum PhoneAppIcon
 {
 	APP_CAMERA,
 	APP_CHAT,
