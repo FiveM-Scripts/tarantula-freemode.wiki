@@ -2,7 +2,7 @@ Phone Icons:
 ```csharp
 enum PhoneAppIcon
 {
-	APP_CAMERA,
+	APP_CAMERA = 1,
 	APP_CHAT,
 	APP_EMPTY,
 	APP_MESSAGING = 4,
